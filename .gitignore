@@ -1,0 +1,19 @@
+# Local office drafts (kept locally, excluded from GitHub)
+*.docx
+
+# Environment & secrets (never commit real credentials)
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
